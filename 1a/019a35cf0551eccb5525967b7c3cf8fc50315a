@@ -1,0 +1,47 @@
+db/mongo-changelog.yaml
+  h_26c2061ab307d8 41-52
+  human 53
+---
+{
+  "attestations": [
+    {
+      "entries": [
+        {
+          "accepted_lines": 12,
+          "added_lines": 12,
+          "deleted_lines": 0,
+          "hash": "h_26c2061ab307d8",
+          "lines": "41-52",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 1,
+          "added_lines": 1,
+          "deleted_lines": 13,
+          "hash": "human",
+          "lines": "53",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "db/mongo-changelog.yaml"
+    }
+  ],
+  "base_commit_sha": "2fa4b04fbf1f0bee08bf3ec6f6be08c9d981eefe",
+  "branch": "main",
+  "commit_sha": "1a019a35cf0551eccb5525967b7c3cf8fc50315a",
+  "commit_time": "2026-10-21T16:22:56+05:30",
+  "commit_type": "direct_commit",
+  "harness_aidlc_version": "1.4.35",
+  "prompts": {
+    "human": {
+      "accepted_lines": 1,
+      "agent_id": null,
+      "human_author": "Bikram Kumar <bikram.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 1,
+      "total_deletions": 13
+    }
+  },
+  "repo": "https://github.com/bikramHarness/bikramdbops",
+  "schema_version": "authorship/3.0.0"
+}
