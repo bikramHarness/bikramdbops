@@ -1,0 +1,38 @@
+db/ex-changelog.yaml
+  human 75-89
+---
+{
+  "attestations": [
+    {
+      "entries": [
+        {
+          "accepted_lines": 15,
+          "added_lines": 15,
+          "deleted_lines": 15,
+          "hash": "human",
+          "lines": "75-89",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "db/ex-changelog.yaml"
+    }
+  ],
+  "base_commit_sha": "73906b9104c238822f4aef9d4794cd8fea84526d",
+  "branch": "main",
+  "commit_sha": "84d9238cf822e170db79310d2190fc58e2efc5d1",
+  "commit_time": "2026-11-11T14:29:25+05:30",
+  "commit_type": "direct_commit",
+  "harness_aidlc_version": "1.4.35",
+  "prompts": {
+    "human": {
+      "accepted_lines": 15,
+      "agent_id": null,
+      "human_author": "Bikram Kumar <bikram.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 15,
+      "total_deletions": 15
+    }
+  },
+  "repo": "https://github.com/bikramHarness/bikramdbops",
+  "schema_version": "authorship/3.0.0"
+}
