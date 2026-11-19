@@ -1,0 +1,47 @@
+db/ex2-changelog.yaml
+  h_26c2061ab307d8 21-235
+  human 21-235
+---
+{
+  "attestations": [
+    {
+      "entries": [
+        {
+          "accepted_lines": 215,
+          "added_lines": 215,
+          "deleted_lines": 0,
+          "hash": "h_26c2061ab307d8",
+          "lines": "21-235",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 215,
+          "hash": "human",
+          "lines": "21-235",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "db/ex2-changelog.yaml"
+    }
+  ],
+  "base_commit_sha": "53ad2bfabf3d2464ade092c0d15d03838cf6ca03",
+  "branch": "main",
+  "commit_sha": "ac27e0a878dc42d91d7025686b2afc89083c328a",
+  "commit_time": "2026-11-19T16:09:02+05:30",
+  "commit_type": "direct_commit",
+  "harness_aidlc_version": "1.4.35",
+  "prompts": {
+    "human": {
+      "accepted_lines": 0,
+      "agent_id": null,
+      "human_author": "Bikram Kumar <bikram.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 0,
+      "total_deletions": 215
+    }
+  },
+  "repo": "https://github.com/bikramHarness/bikramdbops",
+  "schema_version": "authorship/3.0.0"
+}
