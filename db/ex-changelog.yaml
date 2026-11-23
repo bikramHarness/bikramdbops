@@ -13,6 +13,7 @@ databaseChangeLog:
                   type: INT
                   autoIncrement: true
                   constraints:
+                    primaryKey: true
                     nullable: false
       rollback:
         - dropTable:
@@ -32,6 +33,7 @@ databaseChangeLog:
                   type: INT
                   autoIncrement: true
                   constraints:
+                    primaryKey: true
                     nullable: false
       rollback:
         - dropTable:
