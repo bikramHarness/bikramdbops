@@ -1,0 +1,56 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1
+      author: demo1
+      changes:
+        - createTable:
+            tableName: account
+            columns:
+              - column:
+                  name: id
+                  type: INT
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: name
+                  type: VARCHAR(100)
+      rollback:
+        - dropTable:
+            tableName: account
+
+  - changeSet:
+      id: 2
+      author: demo2
+      changes:
+        - insert:
+            tableName: account
+            columns:
+              - column:
+                  name: id
+                  valueNumeric: 1
+              - column:
+                  name: name
+                  value: 'Alice'
+      rollback:
+        - delete:
+            tableName: account
+            where: "id = 1"
+
+  - changeSet:
+      id: 3
+      author: demo3
+      changes:
+        - insert:
+            tableName: account
+            columns:
+              - column:
+                  name: id
+                  valueNumeric: 1
+              - column:
+                  name: name
+                  value: 'Bob'
+      rollback:
+        - delete:
+            tableName: account
+            where: "id = 1 AND name = 'Bob'"
