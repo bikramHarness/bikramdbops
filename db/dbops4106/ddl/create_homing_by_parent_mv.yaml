@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-homing-by-parent-mv
+      author: harness
+      context: "int,stg"
+      changes:
+        - createBigtableMaterializedView:
+            name: homing_by_parent
+            query: "SELECT\n  h['domain']             AS domain,\n  h['parent_id']          AS parent_id,\n  h['parent_entity_type'] AS parent_entity_type,\n  _key                    AS row_key,\n  h['entity_id']          AS entity_id,\n  h['homing_location']    AS home,\n  h['alternate_id']       AS alternate_id,\n  h['entity_type']        AS entity_type,\n  h['migration_status']   AS migration_status,\n  h['updated_at']         AS time_updated\nFROM homing_tracker ORDER BY _key\n"
+      rollback:
+        - deleteBigtableMaterializedView:
+            name: homing_by_parent

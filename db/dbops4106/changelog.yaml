@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: ddl/create_homing_tracker_table.yaml
+  - include:
+      file: ddl/create_homing_by_parent_mv.yaml
