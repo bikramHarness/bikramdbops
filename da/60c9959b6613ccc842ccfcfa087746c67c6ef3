@@ -1,0 +1,71 @@
+db/dbops4106/ddl/create_homing_by_parent_mv.yaml
+  human 6-10
+  s_d6e20c8c0c2074::t_501c04747250ae 1-12
+db/dbops4106/ddl/create_homing_tracker_table.yaml
+  human 9
+  s_d6e20c8c0c2074::t_abf0a330c311dd 1-19
+---
+{
+  "attestations": [
+    {
+      "entries": [
+        {
+          "accepted_lines": 5,
+          "added_lines": 5,
+          "deleted_lines": 0,
+          "hash": "human",
+          "lines": "6-10",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 12,
+          "added_lines": 0,
+          "deleted_lines": 0,
+          "hash": "s_d6e20c8c0c2074::t_501c04747250ae",
+          "lines": "1-12",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "db/dbops4106/ddl/create_homing_by_parent_mv.yaml"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 1,
+          "added_lines": 1,
+          "deleted_lines": 2,
+          "hash": "human",
+          "lines": "9",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 17,
+          "added_lines": 0,
+          "deleted_lines": 2,
+          "hash": "s_d6e20c8c0c2074::t_abf0a330c311dd",
+          "lines": "1-19",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "db/dbops4106/ddl/create_homing_tracker_table.yaml"
+    }
+  ],
+  "base_commit_sha": "9b6a80de89952308ad85ef1c9f26686d5525ef50",
+  "branch": "main",
+  "commit_sha": "da60c9959b6613ccc842ccfcfa087746c67c6ef3",
+  "commit_time": "2026-12-22T20:59:44+05:30",
+  "commit_type": "direct_commit",
+  "harness_aidlc_version": "1.4.39",
+  "prompts": {
+    "human": {
+      "accepted_lines": 6,
+      "agent_id": null,
+      "human_author": "Bikram Kumar <bikram.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 6,
+      "total_deletions": 2
+    }
+  },
+  "repo": "https://github.com/bikramHarness/bikramdbops",
+  "schema_version": "authorship/3.0.0"
+}
