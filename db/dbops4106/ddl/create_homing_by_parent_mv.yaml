@@ -3,6 +3,11 @@ databaseChangeLog:
       id: create-homing-by-parent-mv
       author: harness
       context: "int,stg"
+      preConditions:
+        - onFail: MARK_RAN
+        - not:
+            - bigtableMaterializedViewExists:
+                viewName: homing_by_parent
       changes:
         - createBigtableMaterializedView:
             name: homing_by_parent

@@ -4,10 +4,9 @@ databaseChangeLog:
       author: harness
       context: "int,stg"
       preConditions:
-        - onError: MARK_RAN
         - onFail: MARK_RAN
         - not:
-            - tableExists:
+            - bigtableTableExists:
                 tableName: homing_tracker
       changes:
         - createBigtableTable:
