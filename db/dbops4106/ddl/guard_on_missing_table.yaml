@@ -1,0 +1,23 @@
+databaseChangeLog:
+  # DBOPS-4106 review comment 1: a row precondition on a table that does not exist must be a
+  # *failure* (handled by onFail), not an *error* (handled by onError).
+  # Expected: precondition fails -> MARK_RAN, the canary table is NOT created, pipeline continues.
+  # Before the fix: NotFoundException escaped as an error -> onError: HALT -> pipeline failed.
+  - changeSet:
+      id: guard-on-missing-table
+      author: harness
+      context: "int,stg"
+      preConditions:
+        - onFail: MARK_RAN
+        - onError: HALT
+        - bigtableRowExists:
+            tableName: dbops4106_missing_table
+            rowKeyPrefix: "seed#"
+      changes:
+        - createBigtableTable:
+            tableName: dbops4106_canary_should_not_exist
+            columnFamilies:
+              - name: c
+      rollback:
+        - deleteBigtableTable:
+            tableName: dbops4106_canary_should_not_exist
