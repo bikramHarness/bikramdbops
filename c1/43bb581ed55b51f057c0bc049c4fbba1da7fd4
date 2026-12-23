@@ -1,0 +1,47 @@
+db/dbops4106/changelog.yaml
+  human 2-5
+  s_8118703fe3f872::t_d32bfd557f45f0 2-6
+---
+{
+  "attestations": [
+    {
+      "entries": [
+        {
+          "accepted_lines": 4,
+          "added_lines": 4,
+          "deleted_lines": 5,
+          "hash": "human",
+          "lines": "2-5",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 5,
+          "hash": "s_8118703fe3f872::t_d32bfd557f45f0",
+          "lines": "2-6",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "db/dbops4106/changelog.yaml"
+    }
+  ],
+  "base_commit_sha": "7260b2e129dc0c39ceaaeeb6ca700d24fc9bb53e",
+  "branch": "main",
+  "commit_sha": "c143bb581ed55b51f057c0bc049c4fbba1da7fd4",
+  "commit_time": "2026-12-23T17:39:04+05:30",
+  "commit_type": "direct_commit",
+  "harness_aidlc_version": "1.4.39",
+  "prompts": {
+    "human": {
+      "accepted_lines": 4,
+      "agent_id": null,
+      "human_author": "Bikram Kumar <bikram.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 4,
+      "total_deletions": 5
+    }
+  },
+  "repo": "https://github.com/bikramHarness/bikramdbops",
+  "schema_version": "authorship/3.0.0"
+}
