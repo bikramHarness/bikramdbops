@@ -1,8 +1,7 @@
 databaseChangeLog:
-  # Temporarily commented out to test only guard-on-missing-table against the old image.
-  # - include:
-  #     file: ddl/create_homing_tracker_table.yaml
-  # - include:
-  #     file: ddl/create_homing_by_parent_mv.yaml
+  - include:
+      file: ddl/create_homing_tracker_table.yaml
+  - include:
+      file: ddl/create_homing_by_parent_mv.yaml
   - include:
       file: ddl/guard_on_missing_table.yaml
