@@ -1,53 +1,39 @@
 db/dbops4106/ddl/guard_on_missing_table.yaml
   s_27db5d6c56b087::t_2d126b61e9b874 1-23
 db/dbops4106/changelog.yaml
-  human 6-7
+  s_27db5d6c56b087::t_91fe8cb728f625 6-7
 ---
 {
-  "attestations": [
-    {
-      "entries": [
-        {
-          "accepted_lines": 23,
-          "added_lines": 23,
-          "deleted_lines": 0,
-          "hash": "s_27db5d6c56b087::t_2d126b61e9b874",
-          "lines": "1-23",
-          "overridden_lines": 0
-        }
-      ],
-      "file": "db/dbops4106/ddl/guard_on_missing_table.yaml"
-    },
-    {
-      "entries": [
-        {
-          "accepted_lines": 2,
-          "added_lines": 2,
-          "deleted_lines": 0,
-          "hash": "human",
-          "lines": "6-7",
-          "overridden_lines": 0
-        }
-      ],
-      "file": "db/dbops4106/changelog.yaml"
-    }
-  ],
-  "base_commit_sha": "35831d0622f3ff858b350a145e22095c978ccded",
-  "branch": "main",
-  "commit_sha": "4026284327b980a7381da2ccee68f557bfc817ba",
-  "commit_time": "2026-12-23T17:28:36+05:30",
-  "commit_type": "direct_commit",
-  "harness_aidlc_version": "1.4.39",
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4026284327b980a7381da2ccee68f557bfc817ba",
   "prompts": {
-    "human": {
-      "accepted_lines": 2,
-      "agent_id": null,
+    "27db5d6c56b087eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a884df31-faf7-494b-a793-656f7ec221b1",
+        "model": "claude-opus-5-5"
+      },
       "human_author": "Bikram Kumar <bikram.kumar@harness.io>",
-      "overriden_lines": 0,
-      "total_additions": 2,
-      "total_deletions": 0
+      "total_additions": 23,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0
     }
   },
-  "repo": "https://github.com/bikramHarness/bikramdbops",
-  "schema_version": "authorship/3.0.0"
+  "humans": {
+    "h_26c2061ab307d8": {
+      "author": "Bikram Kumar <bikram.kumar@harness.io>"
+    }
+  },
+  "sessions": {
+    "s_27db5d6c56b087": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a884df31-faf7-494b-a793-656f7ec221b1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Bikram Kumar <bikram.kumar@harness.io>"
+    }
+  }
 }
